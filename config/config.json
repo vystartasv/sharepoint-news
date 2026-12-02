@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "news-hub-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/newsHub/NewsHubWebPart.js",
+          "manifest": "./src/webparts/newsHub/NewsHubWebPart.manifest.json"
+        }
+      ]
+    },
+    "news-ticker-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/newsTicker/NewsTickerApplicationCustomizer.js",
+          "manifest": "./src/extensions/newsTicker/NewsTickerApplicationCustomizer.manifest.json"
+        }
+      ]
+    },
+    "events-hub-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/eventsHub/EventsHubWebPart.js",
+          "manifest": "./src/webparts/eventsHub/EventsHubWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NewsHubWebPartStrings": "lib/webparts/newsHub/loc/{locale}.js",
+    "NewsTickerApplicationCustomizerStrings": "lib/extensions/newsTicker/loc/{locale}.js",
+    "EventsHubWebPartStrings": "lib/webparts/eventsHub/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "b4195da9-6d04-4c80-851c-2fdbaf0f1b50",
+  "alias": "EventsHubWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Events Hub" },
+    "description": { "default": "Upcoming events with countdown, agenda, card and compact views — from a SharePoint Events list" },
+    "officeFabricIconFontName": "Calendar",
+    "properties": {
+      "heading": "Upcoming events", "view": "countdown", "maxItems": 6, "listTitle": "Events", "accent": "#0d9488", "showDescription": true
+    }
+  }]
+}

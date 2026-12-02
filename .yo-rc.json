@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "sharepoint-news",
+    "environment": "spo",
+    "packageManager": "npm",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "NewsHub",
+    "componentDescription": "Polished news hub with many views",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "26.13.1",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "sharepoint-news",
+    "libraryId": "bf343a09-e548-416b-92ec-3d74d168c61f",
+    "solutionShortDescription": "sharepoint-news description",
+    "skipFeatureDeployment": true
+  }
+}

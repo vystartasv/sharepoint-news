@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sharepoint-news-client-side-solution",
+    "id": "bf343a09-e548-416b-92ec-3d74d168c61f",
+    "version": "1.2.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "SharePoint News contributors",
+      "websiteUrl": "https://github.com/",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Beautiful SharePoint news and events \u2014 News Hub (7 views), Events Hub (countdown, agenda, cards) plus a breaking-news ticker."
+      },
+      "longDescription": {
+        "default": "An open-source, polished alternative to the out-of-the-box news experience: News Hub web part (hero, magazine, grid, carousel, list, compact, timeline) reading news posts from Site Pages or a provisioned News list, plus a News Ticker application customizer for the top placeholder."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": [
+        "Content management"
+      ]
+    },
+    "features": [
+      {
+        "title": "sharepoint-news Feature",
+        "description": "The feature that activates elements of the sharepoint-news solution.",
+        "id": "c39e273d-6c46-4b62-9cad-768214a6fbbd",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sharepoint-news.sppkg"
+  }
+}

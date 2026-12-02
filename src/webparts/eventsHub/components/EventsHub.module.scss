@@ -1,0 +1,56 @@
+.eventsHub { --ev-accent: #0d9488; font-family: "Segoe UI", system-ui, sans-serif; color: #242424; padding: 4px 2px 12px; }
+.dark { color: #f3f3f3; }
+.header { margin-bottom: 16px; }
+.heading { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -.02em; }
+.heading::after { content: ""; display: block; width: 44px; height: 4px; border-radius: 2px; background: var(--ev-accent); margin-top: 6px; }
+.chip { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ev-accent); white-space: nowrap; }
+.meta { font-size: 12px; opacity: .75; }
+.excerpt { font-size: 13px; line-height: 1.5; opacity: .85; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.cardTitle { font-size: 15px; font-weight: 700; line-height: 1.35; }
+a { color: inherit; text-decoration: none; }
+
+.dateBadge { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 52px; padding: 6px 8px; border-radius: 12px; background: var(--ev-accent); color: #fff; line-height: 1.1; }
+.dateDay { font-size: 18px; font-weight: 800; }
+.dateMonth { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+.hero { position: relative; display: block; border-radius: 16px; overflow: hidden; min-height: 320px; background: #0b2a2a; }
+.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.heroOverlay { position: absolute; inset: auto 0 0 0; padding: 44px 22px 20px; display: flex; flex-direction: column; gap: 8px; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.84)); }
+.heroOverlay .chip { color: #7ef0dd; }
+.heroTitle { font-size: 26px; font-weight: 800; line-height: 1.2; }
+.heroMeta { font-size: 13px; opacity: .92; }
+.countdown { display: flex; gap: 8px; margin-top: 6px; }
+.countUnit { display: flex; flex-direction: column; align-items: center; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); border-radius: 12px; padding: 8px 0; min-width: 58px; }
+.countValue { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.countLabel { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.restRow { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.miniCard { display: flex; gap: 12px; align-items: center; padding: 10px; border: 1px solid rgba(128,128,128,.25); border-radius: 14px; transition: box-shadow .2s, transform .2s; }
+.miniCard:hover, .card:hover, .agendaRow:hover { box-shadow: 0 10px 28px rgba(0,0,0,.14); transform: translateY(-2px); }
+.miniCard > span:last-child { display: flex; flex-direction: column; gap: 4px; }
+.miniTitle { font-weight: 700; font-size: 14px; }
+
+.agenda { display: flex; flex-direction: column; gap: 18px; }
+.agendaDay { display: block; }
+.agendaHeading { margin: 0 0 8px; font-size: 13px; letter-spacing: .05em; text-transform: uppercase; color: var(--ev-accent); }
+.agendaRow { display: grid; grid-template-columns: 84px 1fr auto; gap: 14px; align-items: center; padding: 12px; border: 1px solid rgba(128,128,128,.25); border-radius: 14px; transition: box-shadow .2s, transform .2s; margin-bottom: 8px; }
+.agendaTime { font-weight: 700; font-size: 13px; white-space: nowrap; }
+.agendaBody { display: flex; flex-direction: column; gap: 5px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; border: 1px solid rgba(128,128,128,.25); border-radius: 16px; overflow: hidden; transition: box-shadow .2s, transform .2s; }
+.cardImage { position: relative; display: block; }
+.cardImage img { width: 100%; height: 150px; object-fit: cover; display: block; }
+.badgeWrap { position: absolute; left: 12px; bottom: 12px; }
+.cardBody { padding: 14px; display: flex; flex-direction: column; gap: 7px; }
+
+.compact { list-style: none; margin: 0; padding: 0; }
+.compact li { border-bottom: 1px solid rgba(128,128,128,.25); }
+.compact a { display: flex; gap: 14px; align-items: center; padding: 10px 4px; }
+.compactTitle { font-weight: 600; font-size: 14px; flex: 1; }
+
+.state { border: 1px dashed rgba(128,128,128,.5); border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 6px; text-align: center; }
+.skeleton { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.skeleton span { height: 190px; border-radius: 16px; background: linear-gradient(100deg, rgba(128,128,128,.15) 40%, rgba(128,128,128,.3) 50%, rgba(128,128,128,.15) 60%); background-size: 200% 100%; animation: evShimmer 1.4s infinite; }
+@keyframes evShimmer { to { background-position: -200% 0; } }
+@media (max-width: 700px) { .agendaRow { grid-template-columns: 64px 1fr; } .agendaRow .chip { display: none; } .heroTitle { font-size: 21px; } }
+@media (prefers-reduced-motion: reduce) { .miniCard, .card, .agendaRow { transition: none; } }

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <!-- News Article fields (also created by scripts/provision.* for existing sites) -->
+  <Field ID="{2c4779c4-dfaa-4273-bf44-139909e41040}" Name="NewsExcerpt" DisplayName="Excerpt" Type="Note" NumLines="4" RichText="FALSE" Group="News Hub" />
+  <Field ID="{bb9d0244-48eb-49c6-9ce5-9ce638f8d10a}" Name="NewsCategory" DisplayName="Category" Type="Choice" Group="News Hub">
+    <CHOICES>
+      <CHOICE>Company</CHOICE>
+      <CHOICE>Product</CHOICE>
+      <CHOICE>People</CHOICE>
+      <CHOICE>Engineering</CHOICE>
+      <CHOICE>Customers</CHOICE>
+      <CHOICE>Workplace</CHOICE>
+      <CHOICE>Security</CHOICE>
+    </CHOICES>
+  </Field>
+  <Field ID="{90475948-a359-4a60-952b-a8da76b66dd1}" Name="NewsFeatured" DisplayName="Featured" Type="Boolean" Group="News Hub" />
+  <Field ID="{2f1cf863-b925-42e9-a4a5-f8de0ec09788}" Name="NewsPublishDate" DisplayName="Publish date" Type="DateTime" Format="DateOnly" Group="News Hub" />
+  <Field ID="{b15d5c3e-c2dc-4d79-846c-f55f9d2b4ee7}" Name="NewsImage" DisplayName="Image" Type="URL" Format="Image" Group="News Hub" />
+
+  <ContentType ID="0x0100A5BFC97D945E4B54BA5091BD3399E2" Name="News Article" Group="News Hub" Description="A curated news story for the News Hub list source." Version="0">
+    <FieldRefs>
+      <FieldRef ID="{2c4779c4-dfaa-4273-bf44-139909e41040}" />
+      <FieldRef ID="{bb9d0244-48eb-49c6-9ce5-9ce638f8d10a}" />
+      <FieldRef ID="{90475948-a359-4a60-952b-a8da76b66dd1}" />
+      <FieldRef ID="{2f1cf863-b925-42e9-a4a5-f8de0ec09788}" />
+      <FieldRef ID="{b15d5c3e-c2dc-4d79-846c-f55f9d2b4ee7}" />
+    </FieldRefs>
+  </ContentType>
+
+  <!-- News ticker in the top placeholder. Activate per site with scripts/provision.* (m365 spo customaction add). -->
+  <CustomAction Id="NewsTicker" Location="ClientSideExtension.ApplicationCustomizer" ClientSideComponentId="8f168a06-6f7c-48b1-b30b-0368c4aeceae" ClientSideComponentProperties="{&quot;label&quot;:&quot;Latest&quot;,&quot;maxItems&quot;:5,&quot;rotateSeconds&quot;:7}">
+  </CustomAction>
+</Elements>

@@ -20,6 +20,12 @@ A polished, open-source alternative to the out-of-the-box SharePoint news experi
 
 Every view shares: category chips with live filtering, author initials avatars, read-time estimates, featured badges, skeleton loading, graceful empty/error states, dark-theme support, responsive layout, `prefers-reduced-motion` support, and ARIA-labelled regions and controls.
 
+## Screenshot
+
+![News Hub Hero view](docs/screenshots/news-hero.png)
+
+Live SharePoint capture, framed to the web part so the page title area and tenant account bylines are omitted.
+
 ### Four event views
 
 **Countdown hero** (next event with a live countdown) · **Agenda** (grouped by day) · **Cards** · **Compact list**
@@ -61,7 +67,7 @@ npm i -g @pnp/cli-microsoft365
 # Windows:  ./scripts/provision.ps1 -Site https://contoso.sharepoint.com/sites/intranet
 ```
 
-This creates the **News** list with `NewsExcerpt`, `NewsCategory`, `NewsFeatured`, `NewsPublishDate` and `NewsImage` fields, and registers the **News Ticker** application customizer on the site. The declarative equivalent ships in [`sharepoint/assets/elements.xml`](/Users/vilius/.t3/projects/sharepoint-news/sharepoint/assets/elements.xml) (fields + `News Article` content type + ticker custom action) for feature-based deployment.
+This creates the **News** list with `NewsExcerpt`, `NewsCategory`, `NewsFeatured`, `NewsPublishDate` and `NewsImage` fields, and registers the **News Ticker** application customizer on the site. The declarative equivalent ships in [`sharepoint/assets/elements.xml`](sharepoint/assets/elements.xml) (fields + `News Article` content type + ticker custom action) for feature-based deployment.
 
 ## Project structure
 

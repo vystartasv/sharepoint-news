@@ -24,7 +24,7 @@ Every view shares: category chips with live filtering, author initials avatars, 
 
 ![News Hub Hero view](docs/screenshots/news-hero.png)
 
-Live SharePoint capture, framed to the web part so the page title area and tenant account bylines are omitted.
+2× capture from the published SharePoint test page, framed to the web part; the page title and account bylines are omitted.
 
 ### Four event views
 
@@ -36,7 +36,7 @@ Live SharePoint capture, framed to the web part so the page title area and tenan
 | --- | --- | --- |
 | **News posts (Site Pages)** — default | Zero-setup. Uses the news posts you already publish (`PromotedState = 2` in the Site Pages library) | None. Add the web part and go |
 | **News list** | Curated/editorial news with categories, featured flags and publish dates | Run a provisioning script (below), or deploy the included `News Article` content type (`0x0100A5BFC97D945E4B54BA5091BD3399E2`) |
-| **Events Calendar** | Upcoming events with date, time, location and category | Select the Events list in the Events Hub web part. It reads the standard `EventDate`, `EndDate`, `Location`, `Category`, `Description` and `fAllDayEvent` fields; no custom content type is required. |
+| **Events Calendar** | Upcoming events with date, time, location and category | Create a standard SharePoint Events list (named `Events`, or enter its title in the web part). It reads `EventDate`, `EndDate`, `Location`, `Category`, `Description` and `fAllDayEvent`; no custom content type is required. |
 
 No custom content type is needed for the default News source or the Events Calendar. The pack improves the presentation of SharePoint content that teams already manage, and adds no mandatory schema.
 

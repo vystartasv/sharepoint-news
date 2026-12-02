@@ -36,7 +36,7 @@ Every view shares: category chips with live filtering, author initials avatars, 
 | --- | --- | --- |
 | **News posts (Site Pages)** — default | Zero-setup. Uses the news posts you already publish (`PromotedState = 2` in the Site Pages library) | None. Add the web part and go |
 | **News list** | Curated/editorial news with categories, featured flags and publish dates | Run a provisioning script (below), or deploy the included `News Article` content type (`0x0100A5BFC97D945E4B54BA5091BD3399E2`) |
-| **Events Calendar** | Upcoming events with date, time, location and category | Create a standard SharePoint Events list (named `Events`, or enter its title in the web part). It reads `EventDate`, `EndDate`, `Location`, `Category`, `Description` and `fAllDayEvent`; no custom content type is required. |
+| **Events Calendar** | Upcoming events with date, time, location and category | Use an existing SharePoint Events list or create one with the command below. The web part reads `EventDate`, `EndDate`, `Location`, `Category`, `Description` and `fAllDayEvent`; no custom content type is required. |
 
 No custom content type is needed for the default News source or the Events Calendar. The pack improves the presentation of SharePoint content that teams already manage, and adds no mandatory schema.
 
@@ -68,6 +68,14 @@ npm i -g @pnp/cli-microsoft365
 ```
 
 This creates the **News** list with `NewsExcerpt`, `NewsCategory`, `NewsFeatured`, `NewsPublishDate` and `NewsImage` fields, and registers the **News Ticker** application customizer on the site. The declarative equivalent ships in [`sharepoint/assets/elements.xml`](sharepoint/assets/elements.xml) (fields + `News Article` content type + ticker custom action) for feature-based deployment.
+
+Create the standard Events list with [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/cmd/spo/list/list-add/) (skip this if the site already has one):
+
+```bash
+m365 spo list add --webUrl https://contoso.sharepoint.com/sites/intranet --title Events --baseTemplate Events
+```
+
+The Events Hub defaults to the list title `Events`; change it in the web part if your list uses another title.
 
 ## Project structure
 

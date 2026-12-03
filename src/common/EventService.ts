@@ -1,7 +1,22 @@
 import { SPHttpClient, SPHttpClientResponse } from '@microsoft/sp-http';
 import { IEventItem } from './IEventItem';
 
-const img = (seed: string): string => `https://picsum.photos/seed/${seed}/1200/700`;
+import townhallImage from './eventImages/townhall.jpg';
+import wellbeingImage from './eventImages/wellbeing.jpg';
+import hackathonImage from './eventImages/hackathon.jpg';
+import onboardingImage from './eventImages/onboarding.jpg';
+import showcaseImage from './eventImages/showcase.jpg';
+import socialImage from './eventImages/social.jpg';
+
+const mockEventImages: Record<string, string> = {
+  'event-townhall': townhallImage,
+  'event-yoga': wellbeingImage,
+  'event-hack': hackathonImage,
+  'event-onboard': onboardingImage,
+  'event-demo': showcaseImage,
+  'event-social': socialImage
+};
+const img = (seed: string): string => mockEventImages[seed] || showcaseImage;
 const inDays = (d: number, h: number): Date => { const t = new Date(); t.setDate(t.getDate() + d); t.setHours(h, 0, 0, 0); return t; };
 
 export const MOCK_EVENTS: IEventItem[] = [

@@ -41,3 +41,14 @@ obj
 /tenant-screenshot.png
 /.claude/
 /docs/screenshots/*.png
+!/docs/screenshots/events-agenda.png
+!/docs/screenshots/events-cards.png
+!/docs/screenshots/events-compact.png
+!/docs/screenshots/events-countdown.png
+!/docs/screenshots/news-local-carousel.png
+!/docs/screenshots/news-local-grid.png
+!/docs/screenshots/news-local-hero.png
+!/docs/screenshots/news-local-list.png
+!/docs/screenshots/news-local-magazine.png
+!/docs/screenshots/news-local-compact.png
+!/docs/screenshots/news-local-timeline.png

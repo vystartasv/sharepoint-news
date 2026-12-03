@@ -1,8 +1,8 @@
 <img src="assets/icon.svg" width="64" height="64" alt="SharePoint News icon">
 
-# SharePoint News — News Hub + Events Hub + News Ticker
+# SharePoint News
 
-A polished, open-source alternative to the out-of-the-box SharePoint news experience. Built on **SPFx 1.24** (React 18.3.1, Node 22/24/26 — see the [SPFx 1.24 release notes](https://learn.microsoft.com/sharepoint/dev/spfx/release-1.24.0)).
+Give SharePoint news and events a clearer, more engaging home. **SharePoint News** is an open-source SPFx package with three focused parts: a seven-view News Hub, a four-view Events Hub, and a site-wide News Ticker. Built on **SPFx 1.24** (React 18.3.1, Node 22/24/26 — see the [SPFx 1.24 release notes](https://learn.microsoft.com/sharepoint/dev/spfx/release-1.24.0)).
 
 ![Views](https://img.shields.io/badge/views-7-brightgreen) ![SPFx](https://img.shields.io/badge/SPFx-1.24-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -20,15 +20,55 @@ A polished, open-source alternative to the out-of-the-box SharePoint news experi
 
 Every view shares: category chips with live filtering, author initials avatars, read-time estimates, featured badges, skeleton loading, graceful empty/error states, dark-theme support, responsive layout, `prefers-reduced-motion` support, and ARIA-labelled regions and controls.
 
-## Screenshot
+## News Hub in SharePoint
 
 ![News Hub Hero view](docs/screenshots/news-hero.png)
 
-2× capture from the published SharePoint test page, framed to the web part; the page title and account bylines are omitted.
+Published SharePoint page capture, framed to the web part. The page title and account bylines are omitted. This is the published News Hub view; Events Hub has not been captured in the live tenant.
 
-### Four event views
+The Hero view gives the lead story room to breathe while keeping two more updates in reach. Switch to Magazine, Card grid, Carousel, List, Compact headlines, or Timeline to fit the page and its audience.
 
-**Countdown hero** (next event with a live countdown) · **Agenda** (grouped by day) · **Cards** · **Compact list**
+### More News Hub views
+
+These local component captures render the current source with fictional stories and licensed stock photography. They use local sample data and do not connect to SharePoint. Photography credits and source licenses are listed in [ASSET_CREDITS.md](docs/ASSET_CREDITS.md). Captured **3 December 2026**.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/news-local-hero.png" alt="News Hub hero view with a quarterly results feature and three supporting stories" width="100%"><br><strong>Hero spotlight</strong> — lead with one story and keep three more in reach.</td>
+    <td><img src="docs/screenshots/news-local-grid.png" alt="News Hub card grid with three featured stories and category labels" width="100%"><br><strong>Card grid</strong> — scan several stories at the same weight.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/news-local-carousel.png" alt="News Hub carousel with a featured story and previous and next controls" width="100%"><br><strong>Carousel</strong> — focus on one story with working navigation controls.</td>
+    <td><img src="docs/screenshots/news-local-list.png" alt="News Hub list view with four stories, excerpts, and dates" width="100%"><br><strong>List</strong> — read more context in a compact vertical layout.</td>
+  </tr>
+</table>
+
+The other News Hub layouts — **Magazine**, **Compact headlines**, and **Timeline** — are shown below. The complete set of seven views is selectable in the web part settings. Magazine and Timeline are scaled down in their captures so the full layouts fit in frame.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/news-local-magazine.png" alt="News Hub magazine layout with a large lead story and supporting story cards" width="100%"><br><strong>Magazine</strong> — give the lead story more room.</td>
+    <td><img src="docs/screenshots/news-local-compact.png" alt="News Hub compact headlines with category labels and publication dates" width="100%"><br><strong>Compact headlines</strong> — fit more updates into a narrow section.</td>
+    <td><img src="docs/screenshots/news-local-timeline.png" alt="News Hub timeline with stories arranged by publication date" width="100%"><br><strong>Timeline</strong> — follow updates in publication order.</td>
+  </tr>
+</table>
+
+## Events Hub
+
+Put the next event first, then keep the upcoming schedule close at hand. The **Countdown** view pairs a featured event with a live countdown and a short list of what follows; **Agenda**, **Cards**, and **Compact list** offer alternate ways to scan the same Events calendar.
+
+The Events Hub reads standard SharePoint Events list fields. Its screenshots below are local component captures using fictional events and licensed stock photography; they do not connect to SharePoint. Photography credits and source licenses are listed in [ASSET_CREDITS.md](docs/ASSET_CREDITS.md). Captured **3 December 2026**.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/events-countdown.png" alt="Events Hub countdown view with a featured town hall and three upcoming events" width="100%"><br><strong>Countdown</strong> — spotlight the next event and keep three more in view.</td>
+    <td><img src="docs/screenshots/events-agenda.png" alt="Events Hub agenda view grouping four upcoming events by day" width="100%"><br><strong>Agenda</strong> — scan the schedule by day, time, and category.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/events-cards.png" alt="Events Hub card view with four event photos, dates, categories, and descriptions" width="100%"><br><strong>Cards</strong> — browse events with a photo and useful details.</td>
+    <td><img src="docs/screenshots/events-compact.png" alt="Events Hub compact list with four event dates, titles, and locations" width="100%"><br><strong>Compact list</strong> — fit the upcoming schedule into a smaller space.</td>
+  </tr>
+</table>
 
 ## Where news comes from — you choose
 

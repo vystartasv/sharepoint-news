@@ -1,6 +1,7 @@
 import { SPHttpClient, SPHttpClientResponse } from '@microsoft/sp-http';
 import { INewsItem, NewsSource } from './INewsItem';
 import { MOCK_NEWS } from './MockNews';
+import fallbackImage from './newsImages/workplace.jpg';
 
 export interface INewsQuery {
   source: NewsSource;
@@ -10,7 +11,7 @@ export interface INewsQuery {
   listTitle: string;
 }
 
-const FALLBACK_IMAGE = 'https://picsum.photos/seed/sharepoint-news/1200/700';
+const FALLBACK_IMAGE = fallbackImage;
 
 function stripHtml(html: string): string {
   if (!html) { return ''; }

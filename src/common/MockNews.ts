@@ -1,6 +1,24 @@
 import { INewsItem } from './INewsItem';
 
-const img = (seed: string): string => `https://picsum.photos/seed/${seed}/1200/700`;
+import quarterlyImage from './newsImages/quarterly.jpg';
+import workplaceImage from './newsImages/workplace.jpg';
+import engineeringImage from './newsImages/engineering.jpg';
+import volunteeringImage from './newsImages/volunteering.jpg';
+import searchImage from './newsImages/search.jpg';
+import accessibilityImage from './newsImages/accessibility.jpg';
+
+const mockNewsImages: Record<string, string> = {
+  'news-finance': quarterlyImage,
+  'news-office': workplaceImage,
+  'news-code': engineeringImage,
+  'news-people': volunteeringImage,
+  'news-search': searchImage,
+  'news-a11y': accessibilityImage,
+  'news-security': searchImage,
+  'news-green': volunteeringImage,
+  'news-health': accessibilityImage
+};
+const img = (seed: string): string => mockNewsImages[seed] || workplaceImage;
 const daysAgo = (d: number): Date => new Date(Date.now() - d * 86400000);
 
 export const MOCK_NEWS: INewsItem[] = [

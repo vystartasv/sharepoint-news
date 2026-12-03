@@ -22,11 +22,11 @@ Every view shares: category chips with live filtering, author initials avatars, 
 
 ## News Hub showcase
 
-![News Hub Hero view with a featured quarterly results story and three distinct supporting stories](docs/screenshots/news-hero.png)
+![News Hub Hero view with a product roadmap lead story, three supporting updates, category filters, and editorial photography](docs/screenshots/news-hero.png)
 
-Current local component capture of the Hero view, using fictional demo stories and licensed stock photos. It renders in sample-data mode and does not connect to SharePoint.
+Current local component capture of the Hero view, using fictional demo stories and licensed stock photos. It renders in sample-data mode and does not connect to SharePoint. Photo sources and licenses are listed in [ASSET_CREDITS.md](docs/ASSET_CREDITS.md). Captured **3 December 2026**.
 
-The Hero view gives the lead story room to breathe while keeping three more updates in reach. Switch to Magazine, Card grid, Carousel, List, Compact headlines, or Timeline to fit the page and its audience.
+The fictional lead story and its image now describe the same product-planning moment. Switch to Magazine, Card grid, Carousel, List, Compact headlines, or Timeline to fit the page and its audience.
 
 ### More News Hub views
 
@@ -53,7 +53,7 @@ The complete set of seven views is selectable in the web part settings. Magazine
 
 Put the next event first, then keep the upcoming schedule close at hand. The **Countdown** view pairs a featured event with a live countdown and a short list of what follows; **Agenda**, **Cards**, and **Compact list** offer alternate ways to scan the same Events calendar.
 
-The Events Hub reads standard SharePoint Events list fields. Its screenshots below are local component captures using fictional events and licensed stock photography; they do not connect to SharePoint. Photography credits and source licenses are listed in [ASSET_CREDITS.md](docs/ASSET_CREDITS.md). Captured **3 December 2026**.
+The Events Hub reads standard SharePoint Events list fields. It was verified on a published SharePoint page against a standard Events list. The screenshots below are local component captures using fictional events and licensed stock photography; they do not connect to SharePoint. Photography credits and source licenses are listed in [ASSET_CREDITS.md](docs/ASSET_CREDITS.md). Captured **3 December 2026**.
 
 <table>
   <tr>

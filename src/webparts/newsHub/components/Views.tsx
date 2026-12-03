@@ -13,6 +13,10 @@ function fmtDate(d: Date): string {
   return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
+function newestFirst(items: INewsItem[]): INewsItem[] {
+  return items.slice().sort((a, b) => b.published.getTime() - a.published.getTime());
+}
+
 function initials(name: string): string {
   return name.split(/\s+/).filter(Boolean).slice(0, 2).map(p => p[0]).join('').toUpperCase() || '•';
 }
@@ -120,7 +124,7 @@ export const ListView: React.FC<IViewProps> = ({ items, showExcerpt, showAuthor 
 
 export const CompactView: React.FC<IViewProps> = ({ items, showAuthor }) => (
   <ul className={styles.compact}>
-    {items.map(item => (
+    {newestFirst(items).map(item => (
       <li key={item.id}><a href={item.url}><span className={styles.compactDate}>{fmtDate(item.published)}</span>
         <span className={styles.compactTitle}>{item.title}</span>{showAuthor && item.author ? <span className={styles.meta}>{item.author}</span> : undefined}</a></li>
     ))}
@@ -129,7 +133,7 @@ export const CompactView: React.FC<IViewProps> = ({ items, showAuthor }) => (
 
 export const TimelineView: React.FC<IViewProps> = ({ items, showExcerpt, showAuthor }) => (
   <ol className={styles.timeline}>
-    {items.map(item => (
+    {newestFirst(items).map(item => (
       <li key={item.id} className={styles.timelineItem}>
         <span className={styles.timelineDate}>{fmtDate(item.published)}</span>
         <a className={styles.listRow} href={item.url}>

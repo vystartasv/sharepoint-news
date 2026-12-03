@@ -17,6 +17,9 @@ const mockEventImages: Record<string, string> = {
   'event-social': socialImage
 };
 const img = (seed: string): string => mockEventImages[seed] || showcaseImage;
+// ponytail: cycle bundled fallbacks for SharePoint numeric IDs; repeats after six images.
+const listEventImages = [townhallImage, wellbeingImage, hackathonImage, onboardingImage, showcaseImage, socialImage];
+const listItemImage = (id: number): string => listEventImages[(Math.max(1, id) - 1) % listEventImages.length] || showcaseImage;
 const inDays = (d: number, h: number): Date => { const t = new Date(); t.setDate(t.getDate() + d); t.setHours(h, 0, 0, 0); return t; };
 
 export const MOCK_EVENTS: IEventItem[] = [
@@ -72,7 +75,7 @@ export class EventService {
         end: new Date(r.EndDate || r.EventDate || Date.now()),
         allDay: !!r.fAllDayEvent,
         url: r.FileRef || '#',
-        imageUrl: img('event-' + r.Id)
+        imageUrl: listItemImage(r.Id)
       }));
     }
     if (category && category.trim()) {

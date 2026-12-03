@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/webparts/newsHub/components/NewsHub.module.scss"
+        ],
+        "createdAt": "2026-12-03T07:56:36.803Z",
+        "reason": "Agent: this is the Timeline view's vertical date spine, not an accent border on a card; the captured Timeline view uses it to connect dated stories."
+      }
+    ]
+  }
+}

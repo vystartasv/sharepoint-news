@@ -93,6 +93,10 @@ npm run package       # → sharepoint/solution/sharepoint-news.sppkg
 
 Upload the `.sppkg` to your tenant or site app catalog, then add **News Hub** or **Events Hub** to a page. The solution is tenant-wide deployable (`skipFeatureDeployment`).
 
+## Releases
+
+Download the production `.sppkg` from [GitHub Releases](https://github.com/vystartasv/sharepoint-news/releases/latest). Releases are created when a `v*` tag is pushed; maintainers can also run the **Release** workflow for an existing tag. To build the release package locally, run `npm ci` followed by `npm run release`.
+
 ## Provision the News list + ticker (optional)
 
 Uses [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/) (`m365`, the successor of the SPFx/Office 365 CLI):

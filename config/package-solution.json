@@ -3,7 +3,7 @@
   "solution": {
     "name": "sharepoint-news-client-side-solution",
     "id": "bf343a09-e548-416b-92ec-3d74d168c61f",
-    "version": "1.2.4.0",
+    "version": "1.2.5.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "developer": {
